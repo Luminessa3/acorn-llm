@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acorn-llm"
+version = "0.11.23"
+description = "Acorn — 本地 AI 运行时：把大模型压缩成单个 .acorn 文件（内嵌权重+分词器+对话模板），在你的 CPU 上完全离线地聊天、微调、瘦身。零依赖核心，自研 INT4 内核，越小越好且附质量报告。无账号、无云端、无遥测。"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Acorn Contributors" }]
+keywords = ["llm", "local-ai", "offline", "inference", "quantization", "int4", "qwen", "llama", "gemma", "cpu", "lora", "on-device"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []          # 零依赖核心（承诺）
+
+[project.optional-dependencies]
+fast = ["numpy>=1.24"]                   # BLAS + 向量化（推荐）
+gpu = ["torch>=2.0"]                     # GPU 后端（可选，仅提供 NVRTC 运行时与驱动绑定）
+dev = ["numpy>=1.24"]
+
+[project.scripts]
+acorn = "acorn.__main__:main"
+
+[tool.setuptools]
+packages = ["acorn", "acorn._kernels"]
+
+[tool.setuptools.package-data]
+"acorn._kernels" = ["*.c"]               # C 源码随包分发（首次运行自动编译）
+"acorn" = ["_integrity_seeds.json"]      # 完整性自检种子(RSA 签名, 构建时生成)

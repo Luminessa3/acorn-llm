@@ -1,0 +1,14 @@
+{
+ "version": 1,
+ "files": {
+  "license.py": "40f3ac00c842df40",
+  "pack.py": "e29cce0ee12c897e",
+  "integrity.py": "8b34992f45bc06ff",
+  "jinja.py": "925d525c594ada5f",
+  "tokenizer.py": "16bcd69fa72dc42f",
+  "_ops.py": "cd7a72729d00a3ab",
+  "_autograd.py": "37b7e6e3e097db8a",
+  "_kernels/acorn_int4.c": "7bdd7668f6b28330"
+ },
+ "sig": "vhJniqm6wsDN4ylYnNsLsPgaZsE/9/l36wyqS7BTpadE3EJ/CnzDdIQYfKM4SpACglr5kQ7mehJ14cUr55nA91vlfkdc9d9VENC7TQHGCyX17IZjumPV8dUgKdx51RrKkacMlZs5W0Mjag+H/lYSdNT5i8elUH42+fcAYkO8ezU="
+}

@@ -1,0 +1,32 @@
+# ==== 模型与大文件(绝不入库) ====
+models/
+*.acorn
+.venv-ref/
+.venv/
+venv/
+
+# ==== 构建产物 ====
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.py[cod]
+
+# ==== 私钥与发布流程(绝不入库!) ====
+# tools/keygen.py 持有 RSA 私钥; release_key.txt 是签名测试密钥。
+# 一旦公开, 任何人都能生成有效授权 key —— 授权体系即告作废。
+tools/
+.acorn/
+.tmp_*
+*.log
+
+# ==== 商业内部文档(定价/策略/攻击面分析) ====
+COMMERCIAL.md
+PRODUCT_PLAN.md
+
+# ==== 无关/待定 ====
+TBD/
+
+# ==== 系统 ====
+Thumbs.db
+.DS_Store

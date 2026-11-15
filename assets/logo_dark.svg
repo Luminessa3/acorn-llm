@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <!-- Acorn Framework — dark-background variant: identical geometry, stem and
+       cap highlight lifted one step so nothing sinks into dark UI chrome. -->
+  <defs>
+    <linearGradient id="dCap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B7A4FC"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="dBody" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="dBolt" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="50%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(0,5)">
+
+    <path d="M120 50 C 115 36, 122 26, 136 23" fill="none"
+          stroke="#C08552" stroke-width="10" stroke-linecap="round"/>
+
+    <path d="M72 100
+             C 66 124, 64 142, 65 158
+             C 66 182, 78 196, 100 205
+             C 110 209, 116 211, 120 212
+             C 124 211, 130 209, 140 205
+             C 162 196, 174 182, 175 158
+             C 176 142, 174 124, 168 100
+             C 154 84, 86 84, 72 100 Z"
+          fill="url(#dBody)"/>
+
+    <path d="M70 101 Q 120 116 170 101" fill="none"
+          stroke="#164E63" stroke-width="8" stroke-linecap="round" opacity="0.35"/>
+
+    <path d="M86 116 C 78 126, 75 138, 75 150" fill="none"
+          stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.4"/>
+
+    <path d="M126 110 L 95 153 L 112 153 L 104 196 L 147 138 L 129 138 Z"
+          fill="url(#dBolt)"/>
+
+    <path d="M52 96
+             C 58 62, 86 44, 120 44
+             C 154 44, 182 62, 188 96
+             C 172 118, 68 118, 52 96 Z"
+          fill="url(#dCap)"/>
+
+    <path d="M74 80 Q 120 58 166 80" fill="none"
+          stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.4"/>
+
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <!-- Acorn Framework — favicon / tiny-size variant (16-24px)
+       Simplified to the three-block silhouette (cap + nut + stem); the bolt is
+       dropped below its readable pixel budget. Bright stem stays visible on
+       both light and dark backgrounds. -->
+  <defs>
+    <linearGradient id="fCap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+    <linearGradient id="fBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+  </defs>
+
+  <!-- stem: thick, bright, visible at 16px -->
+  <path d="M122 54 C 116 42, 122 30, 138 27" fill="none"
+        stroke="#F59E0B" stroke-width="16" stroke-linecap="round"/>
+
+  <!-- nut: squat egg, generous blocks -->
+  <path d="M70 102
+           C 62 130, 62 156, 68 176
+           C 76 198, 98 212, 122 214
+           C 146 212, 168 198, 176 176
+           C 182 156, 182 130, 174 102
+           C 160 84, 84 84, 70 102 Z"
+        fill="url(#fBody)"/>
+
+  <!-- cupule: deep bowl, clearly wider -->
+  <path d="M48 98
+           C 54 60, 88 42, 122 42
+           C 156 42, 190 60, 196 98
+           C 178 120, 66 120, 48 98 Z"
+        fill="url(#fCap)"/>
+</svg>
