@@ -23,7 +23,7 @@ v0.2: RoPE / KV Cache / 流式生成 / top-p / LoRA / 梯度裁剪 / 余弦调�
 """
 from __future__ import annotations
 
-__version__ = "0.11.23"
+__version__ = "0.11.24"
 
 from . import _ops as _ops  # noqa: F401  (内部)
 from .model import TinyGPT, TinyGPTConfig

@@ -7,6 +7,7 @@
 **Big models. Tiny footprint. —— 把大模型装进一枚橡果。**
 
 [![PyPI](https://img.shields.io/pypi/v/acorn-llm.svg)](https://pypi.org/project/acorn-llm/)
+[![GitHub](https://img.shields.io/badge/github-Luminessa3%2Facorn--llm-2b4a3a.svg)](https://github.com/Luminessa3/acorn-llm)
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
 [![Deps](https://img.shields.io/badge/core%20deps-0-brightgreen.svg)](https://pypi.org/project/acorn-llm/)
 [![License](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE)
